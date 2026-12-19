@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas</title>
+<meta name="claude:search" content="Trang Giáng sinh tương tác: kéo chuột để xoay và vẽ nên cây thông bằng những vệt ánh sáng. Khi cây sáng lên, ông già Noel cưỡi tuần lộc bay ngang màn hình từ trái sang phải và thả một hộp quà xuống giữa màn hình. Bấm vào hộp để xem món quà và lá thư ngẫu nhiên. Giống light painting, hạt sáng, đêm tuyết.">
+<meta name="description" content="Kéo để xoay, vẽ cây thông bằng ánh sáng và nhận quà từ ông già Noel.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="tree" aria-label="Cây thông bằng ánh sáng, kéo để xoay"></canvas>
+
+<div id="hud">
+  <p id="hint"></p>
+  <div id="barwrap" aria-hidden="true"><div id="bar"></div></div>
+  <button id="spin" type="button"></button>
+</div>
+
+<div id="santa" aria-hidden="true"></div>
+
+<button id="gift" type="button" hidden>
+  <span class="box" id="boxEmoji">🎁</span>
+  <small></small>
+</button>
+
+<div id="modal" role="dialog" aria-modal="true"><div class="card" id="card"></div></div>
+
+<script src="js/config.js"></script>
+<script src="js/tree.js"></script>
+<script src="js/santa.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
